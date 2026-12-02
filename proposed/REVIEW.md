@@ -93,7 +93,7 @@ This note is not a solicitor’s opinion and it does not say the app is complian
 - Decide whether an invitation email is deleted or anonymised when the account is deleted. Deletion currently leaves it.
 - Read the seven-day backup limit as an operational fact: a restore cannot recover a change older than the retained backups, and Point-in-Time Recovery is off.
 - Ask the solicitor whether the ABN must be printed, and whether any registered business name or address must be printed. Do not invent them.
-- Compare sections 5–19 of ExerciseDB EULA 2026.2 with the public R2 host before submission. The audit did not have those sections. Do not leave the original GIFs on an address anyone can request by id.
+- Compare sections 5–19 of ExerciseDB EULA 2026.2 with the public R2 host before submission. The audit did not have those sections. Do not leave the original GIFs on an address anyone can request by id. The app repository has an unbuilt delivery plan. The public address stays on until a replacement build is installed and tested.
 - Consider insurance and a short written breach note. None is recorded. This review does not say either is legally required.
 
 ## Outstanding verification
