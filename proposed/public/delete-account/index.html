@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delete account · DNA Gym AI</title>
+  <meta name="description" content="Proposed account deletion page for DNA Gym AI. Not legally reviewed and not published.">
+  <link rel="canonical" href="https://dnagymai.com/delete-account">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:site_name" content="DNA Gym AI">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Delete account · DNA Gym AI">
+  <meta property="og:description" content="Proposed account deletion page for DNA Gym AI. Not legally reviewed and not published.">
+  <meta property="og:url" content="https://dnagymai.com/delete-account">
+  <meta property="og:image" content="https://dnagymai.com/assets/og.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">
+        <img src="/assets/logo-dna-gym-ai.png" width="558" height="220" alt="DNA Gym AI">
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="/">Home</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li><li><a href="/health-disclaimer">Health &amp; Fitness</a></li><li><a href="/support">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="page">
+    <div class="wrap">
+      <div class="page-intro">
+        <p class="meta">DNA Gym AI · Proposed Australian release</p>
+        <h1>Delete account</h1>
+        <p class="meta"><span class="nowrap">Draft 2 December 2026</span> · <span class="nowrap">Version 2026-12-02-draft</span></p>
+      </div>
+      <div class="draft-note">
+        <p>Proposed for the operator’s review. This page is not published. It has not been reviewed by an Australian solicitor. It is not legal advice and it is not a statement that DNA Gym AI is legally compliant. Text in square brackets is a missing fact and must be filled from a real record before publication.</p>
+      </div>
+      <article class="prose">
+        
+<h2>Delete inside the app</h2>
+<p>If you are signed in, open Profile. In the Account section, choose Delete account. Confirm Delete account permanently, or choose Cancel to keep the account.</p>
+<p>The app tells you that this permanently deletes the DNA Gym AI account and the workouts, measurements, cardio and programs stored for it.</p>
+<h2>If you cannot open the app</h2>
+<p>Email <a href="mailto:support@dnagymai.com?subject=DNA%20Gym%20AI%20account%20deletion%20request">support@dnagymai.com</a> from the address on the account. Suggested subject: DNA Gym AI account deletion request. Do not send your password, a temporary password, or medical records.</p>
+<h2>What deletion removes</h2>
+<p>The signed-in request asks the server to delete the Auth user. Related profile, workout, program, measurement, cardio, health-connection and entitlement rows for that account are removed by database cascade. A stored Sign in with Apple token is revoked when the server can do so. Revocation failing does not keep the DNA Gym AI account. The phone you confirm on clears its local copy and signs you out.</p>
+<h2>What can remain</h2>
+<ul class="topics">
+  <li>A copy on another device, until that device signs out and clears local data.</li>
+  <li>An invitation record for the email address. Deleting the account does not remove it. Whether that must change is a question for a solicitor.</li>
+  <li>Records that remain in Apple Health. This deletion does not change Apple Health.</li>
+  <li>Supabase database backups. The operator confirmed daily physical backups kept for seven days, with Point-in-Time Recovery off. A deleted account can remain in a backup until that backup ages out. Storage API objects are not part of those database backups. Exercise media loaded from Cloudflare is a separate store, and this draft does not state how long Cloudflare keeps it.</li>
+</ul>
+<p>How information is handled is described in the <a href="/privacy">Privacy Policy</a>.</p>
+
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-brand">DNA Gym AI</p>
+      <p class="footer-tagline">Train smarter. Be a stronger you.</p>
+      <ul class="footer-links">
+        <li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li><li><a href="/health-disclaimer">Health &amp; Fitness Disclaimer</a></li><li><a href="/support">Support</a></li><li><a href="/delete-account" aria-current="page">Delete account</a></li>
+      </ul>
+      <p class="copy">© 2026 DNA Gym AI</p>
+    </div>
+  </footer>
+</body>
+</html>
