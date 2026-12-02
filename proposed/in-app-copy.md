@@ -6,13 +6,13 @@ Version 2026-12-02-draft. This file is the plain text of the proposed website pa
 
 ## Who offers the app
 
-The iPhone app is signed with an Apple Developer account registered as Daniel Barnes (Individual). This draft treats that person as the operator of DNA Gym AI. No ABN, ACN, registered business name or street address is recorded in the product repositories, so none is stated here. An Australian solicitor must confirm the contracting party, and whether an ABN or business name must be shown, before this text is published.
+DNA Gym AI is offered by Daniel Barnes, an Australian sole trader, using his existing Australian Business Number. The iPhone app is signed with an Apple Developer account registered as Daniel Barnes (Individual). This draft does not print the ABN, a registered business name, or a street address. Those details are still to be added from the operator’s own records if a solicitor says they must appear.
 
 The proposed governing law is the law of New South Wales, Australia. That choice is a proposal for the solicitor to settle. It does not remove rights that the Australian Consumer Law, or another Australian law, does not allow a contract to take away.
 
 ## The release this draft describes
 
-The operator intends the first public App Store release to be free, invitation-only, limited to Australia, and available only to people aged 18 or over. Paid subscriptions and availability outside Australia are not part of this draft. The database switch that enforces invitation-only sign-up has not been applied, so this draft must not be published as if that switch were already on.
+The operator has confirmed that the first public App Store release is Australia only, free, invitation-only, and available only to people aged 18 or over. Paid subscriptions and availability outside Australia are not part of this draft. The database switch that enforces invitation-only sign-up has not been applied, so this draft must not be published as if that switch were already on.
 
 Whether the Privacy Act 1988 (Cth) applies to the operator has not been decided in this draft. The Australian Privacy Principles are followed here as the standard the operator proposes to meet. A solicitor must decide whether the Act applies, including through the small-business provisions or because the app is treated as a health service. The same solicitor must decide whether the Health Records and Information Privacy Act 2002 (NSW) applies.
 
@@ -22,23 +22,31 @@ If you create or use an account, the app can hold:
 
 - Your email address, and a password processed by Supabase Auth. The app database does not keep the temporary invitation password.
 
-- Your name, date of birth, sex, training goal, experience and unit preferences, if you enter them.
+- Your name, sex, training goal, experience, unit preferences and an optional goal weight, if you enter them.
 
 - Body measurements you enter, including weight, height, body fat, lean mass and circumferences such as chest, waist, hips and limbs.
 
+- An optional date of birth on your profile, if you choose to save one after health consent.
+
 - Workouts, sets, repetitions, loads, effort notes, exercise notes, programs and cardio sessions.
 
-- A calorie estimate calculated on the device from body weight and the goal you select. It does not use age, sex or height.
+- A calorie estimate calculated on the device from a body weight you have logged or imported, and from the goal you select. It does not use age, sex, height or goal weight.
 
-You can leave date of birth, sex and measurements blank in the current app. For the proposed 18+ release, date of birth would be required so the app can refuse an account for a person under 18. That check is not in TestFlight 0.1.0 (10).
+To use the account you confirm that you are 18 or older. You enter a date of birth for that check. The server checks it against 18 on the Australia/Sydney calendar and does not store the date. It stores that the account was confirmed for the minimum age, and the time of that confirmation. TestFlight 0.1.0 (10) does not contain this check. The database rule is written and has not been applied.
 
-The app does not ask for a photograph, precise location, payment card, or government identifier. The current source has no advertising or analytics kit.
+A date of birth on the profile is separate. You can leave it blank. A new profile date is saved only after you grant health consent. You can clear a date already saved without granting consent again. That date is not the 18+ record, and the calorie estimate does not use it.
+
+Sex is optional. It selects the body illustration. The profile says it is not a medical record. It is not used in the calorie estimate.
+
+Height is a body measurement. A new height is saved only with health consent, and the profile shows the latest height. Goal weight is an optional training target. It is not a measured body weight, and it is not the weight used for the calorie estimate. You can save a goal weight without the health-consent switch, so a training goal stays available if you decline that consent. A solicitor has not decided whether a goal weight is health information.
+
+The app does not ask for a photograph of you, precise location, payment card, or government identifier. The current source has no advertising or analytics kit.
 
 ## Sensitive health information
 
-Body measurements, heart rate, active energy, workout history and calorie estimates can be health information. Under the Australian Privacy Principles, health information is sensitive information and ordinarily requires your consent. This draft proposes that the app ask for that consent before you import Apple Health data and before you save body measurements, and that the version and time be stored in a server record you cannot edit.
+Body measurements, including height, heart rate, active energy, workout history and calorie estimates can be health information. An optional profile date of birth is treated the same way once you choose to save it. Under the Australian Privacy Principles, health information is sensitive information and ordinarily requires your consent. The prepared app asks for that consent before a new body measurement, a new height, a new profile date of birth, or an Apple Health import, and it stores the consent version and time in a server record you cannot edit. Declining or withdrawing consent leaves workout logging, programs and the rest timer available. Information already stored stays until you delete it or delete the account.
 
-The current app does not yet do that. Connecting Apple Health uses Apple’s permission screen. Entering a measurement does not record a separate consent. These pages should not go live until that consent exists.
+That consent is in the app branch prepared for review. It is not in TestFlight 0.1.0 (10), and the database rule has not been applied. These pages should not go live until that build is the one people use and the database rule is on. Apple’s own permission screen is a second step after the in-app consent.
 
 ## Apple Health and Health Connect
 
@@ -58,11 +66,11 @@ The invitation record keeps the email address. Deleting the account does not del
 
 ## Where information is held
 
-Account and training data are stored in Supabase. The app reaches that project at https://auth.dnagymai.com. The Supabase region is not recorded in the repository. [Insert the region shown in the Supabase project dashboard. Do not guess it.]
+Account and training data are stored in Supabase on the Pro plan. The operator read the project dashboard on 2 December 2026. The primary database location is Sydney, Australia. The Supabase region code is ap-southeast-2. The app reaches that project at https://auth.dnagymai.com. A database hosted in Sydney does not mean every company that handles the information does that work in Australia.
 
 Exercise demonstration media may be loaded from a Cloudflare R2 address configured for the app. The website itself is served by Cloudflare. Invitation email is sent through Resend. Sign in with Apple, and Google sign-in where you use it, receive the identity those providers return. For Sign in with Apple, the server stores an Apple refresh token so the Apple link can be revoked when you delete the account. The token is not shown in the app.
 
-The processing countries for Supabase, Cloudflare and Resend are not recorded in the repository. [Insert each country from the provider contract or dashboard. Do not guess it.] Until those countries are known, this draft cannot complete the overseas-disclosure statement in Australian Privacy Principle 8. If information is disclosed overseas, the operator proposes to remain accountable for that handling under that principle, subject to the solicitor’s advice.
+The countries where Supabase’s other processors, Cloudflare, Resend, Apple and Google handle this product’s information are not yet recorded. [Insert each country from the provider contract or dashboard. Do not guess it, and do not copy the Sydney database region into this list.] Until those countries are known, this draft cannot complete the overseas-disclosure statement in Australian Privacy Principle 8. If information is disclosed overseas, the operator proposes to remain accountable for that handling under that principle, subject to the solicitor’s advice.
 
 ## Why it is held
 
@@ -78,7 +86,7 @@ The database uses row-level security so an account reads its own rows. The servi
 
 Profile, workout, program, measurement, cardio, health-connection and entitlement rows are kept while the account exists. Delete account, in Profile, asks the server to delete the signed-in Auth user. Those related rows are removed by database cascade. The device you use for deletion also clears its local copy and signs you out. Another device can keep a copy until it signs out and clears local data.
 
-A backup retention period is not recorded. [Insert the backup retention shown for this Supabase project. Do not guess it.] Deleted information may remain in a provider backup until that backup expires. This draft does not invent a number of days.
+The operator read the Supabase backup settings on 2 December 2026. The project takes automatic physical database backups every day and keeps those scheduled backups for seven days. Point-in-Time Recovery is off. A deleted account can therefore remain inside a database backup until that backup ages out, which on these settings is within seven days of the backup being taken. Storage API objects are not included in those scheduled database backups. The app’s exercise media is loaded from Cloudflare R2, which is a different store, and this draft does not state a Cloudflare retention period. The app code does not use the Supabase Storage API.
 
 ## Access, correction and deletion
 
@@ -96,7 +104,7 @@ There is no written breach procedure in the product repository. The proposed pro
 
 ## Exercise images and other people’s content
 
-Exercise names, instructions and demonstration media include ExerciseDB Pro material. The project describes that material as licensed. The licence is not in the repository, so this draft does not state its terms. The home photograph and the muscle artwork have no licence record in the repository. Montserrat is the bundled font. The rest-timer sounds in the current app are original generated tones. A solicitor, with the licence papers, needs to confirm what can ship in the Australian app.
+The operator purchased the exercise animations and holds the original licence documents on his own computer. The licence wording has not yet been checked against what the app ships, so this draft does not quote the licence or say what it permits. The operator has confirmed that the remaining original artwork was created during development. This draft does not name a registered copyright or a written assignment. Montserrat is the bundled font. The rest-timer sounds in the current app are original generated tones. The approved black DNA GYM AI wordmark is unchanged. A solicitor, with the animation licence papers, still needs to confirm what can ship in the Australian app.
 
 ## Contact
 
@@ -106,7 +114,7 @@ Privacy questions: support@dnagymai.com. Do not send personal, password or healt
 
 ## Who offers the app
 
-The iPhone app is signed with an Apple Developer account registered as Daniel Barnes (Individual). This draft treats that person as the operator of DNA Gym AI. No ABN, ACN, registered business name or street address is recorded in the product repositories, so none is stated here. An Australian solicitor must confirm the contracting party, and whether an ABN or business name must be shown, before this text is published.
+DNA Gym AI is offered by Daniel Barnes, an Australian sole trader, using his existing Australian Business Number. The iPhone app is signed with an Apple Developer account registered as Daniel Barnes (Individual). This draft does not print the ABN, a registered business name, or a street address. Those details are still to be added from the operator’s own records if a solicitor says they must appear.
 
 The proposed governing law is the law of New South Wales, Australia. That choice is a proposal for the solicitor to settle. It does not remove rights that the Australian Consumer Law, or another Australian law, does not allow a contract to take away.
 
@@ -114,15 +122,15 @@ The proposed governing law is the law of New South Wales, Australia. That choice
 
 DNA Gym AI lets you plan and log strength and cardio training, view exercise guidance, estimate a calorie target, and, if you connect Apple Health, import selected health data. Programs labelled AI are assembled on your iPhone from the exercise library and your answers. They are not produced by an external AI service.
 
-The intended public release is free of charge, invitation-only, offered in the Australian App Store, and limited to people aged 18 or over. A store download does not by itself grant access. An authorised invitation can grant complimentary access. That access can be revoked. Revocation does not delete the workouts stored on the account. There is no paid subscription and no in-app purchase in this release. The database control for invitation-only sign-up has not been applied yet.
+The operator has confirmed that the public release is Australia only, free of charge, invitation-only, and limited to people aged 18 or over. A store download does not by itself grant access. An authorised invitation can grant complimentary access. That access can be revoked. Revocation does not delete the workouts stored on the account. There is no paid subscription and no in-app purchase in this release. The database control for invitation-only sign-up has not been applied yet.
 
 ## Age
 
-You must be 18 or older to use the account. The current app does not enforce that rule: date of birth can be left blank, and onboarding can be skipped. These terms must not be published until the app refuses use by a person under 18.
+You must be 18 or older to use the account. The prepared app asks for a date of birth, checks it on the Australia/Sydney calendar, and does not store that date. TestFlight 0.1.0 (10) does not contain this check, and the database rule has not been applied. These terms must not be published until the build people use refuses an account that has not passed that check.
 
 ## Acceptance
 
-Before an account is used, you must confirm that you are 18 or older and accept these terms, the Privacy Policy and the Health & Fitness Disclaimer. The current app records a terms version and time only for some email sign-ups, in Auth user metadata that the signed-in user can change. Invited accounts, Sign in with Apple and Google do not record acceptance. These terms must not be published until acceptance of this version is recorded for every way in, in a server record the user cannot edit.
+Before an account is used, you must confirm that you are 18 or older and accept these terms, the Privacy Policy and the Health & Fitness Disclaimer. The prepared app records that acceptance in a server row the signed-in user cannot edit, for email, invitation, Sign in with Apple and Google. TestFlight 0.1.0 (10) does not contain that screen, and the database rule has not been applied. These terms must not be published until that rule is on and the build people use is the one that records acceptance. Auth user metadata is not the acceptance record.
 
 ## Your account
 
@@ -144,7 +152,7 @@ The operator does not exclude liability for death or personal injury caused by n
 
 ## Your training records
 
-Workouts and measurements you enter stay on your account so the app can show them to you. Exercise names, instructions and demonstration media are part of the product catalogue. Third-party catalogue rights are described in the Privacy Policy. The written ExerciseDB licence is not in the repository.
+Workouts and measurements you enter stay on your account so the app can show them to you. Exercise names, instructions and demonstration media are part of the product catalogue. The operator purchased the exercise animations and holds the licence papers. The wording of that licence still has to be checked before this draft can say what it allows. The remaining original artwork was created during development.
 
 ## Availability and ending access
 
@@ -180,7 +188,7 @@ If you have a medical condition or injury, are pregnant, are returning after a l
 
 ## Calorie estimates
 
-Calorie, energy and body-composition figures are estimates. The maintenance estimate in the current app is body weight in pounds multiplied by 13, then adjusted for the goal you pick, and kept between 1,200 and 6,000 kilocalories. It does not use age, sex or height. It is not a measured requirement and it is not suitable as a diet for a person under 18. The proposed release is limited to people 18 or older. Individual needs differ. People with a medical condition, pregnancy, or an eating-disorder history should not use the estimate in place of professional advice.
+Calorie, energy and body-composition figures are estimates. The maintenance estimate in the current app is body weight in pounds multiplied by 13, then adjusted for the goal you pick, and kept between 1,200 and 6,000 kilocalories. It does not use age, sex, height or goal weight. It is not a measured requirement and it is not suitable as a diet for a person under 18. The proposed release is limited to people 18 or older. Individual needs differ. People with a medical condition, pregnancy, or an eating-disorder history should not use the estimate in place of professional advice.
 
 ## Apple Health
 
@@ -246,6 +254,6 @@ The signed-in request asks the server to delete the Auth user. Related profile, 
 
 - Records that remain in Apple Health. This deletion does not change Apple Health.
 
-- Provider backups. [Insert the Supabase backup retention. It is not recorded, and this draft does not guess a number of days.]
+- Supabase database backups. The operator confirmed daily physical backups kept for seven days, with Point-in-Time Recovery off. A deleted account can remain in a backup until that backup ages out. Storage API objects are not part of those database backups. Exercise media loaded from Cloudflare is a separate store, and this draft does not state how long Cloudflare keeps it.
 
 How information is handled is described in the Privacy Policy.

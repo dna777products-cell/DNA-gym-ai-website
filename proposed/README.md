@@ -6,7 +6,7 @@ These files are for review. They are not the live site.
 
 Do not copy these pages into `public/` until:
 
-1. The square-bracket items in the pages are filled from real records.
+1. The remaining square-bracket items are filled from real records. The Sydney database region and the seven-day backup retention are already filled. The ABN number, any business address, and the other companies’ processing countries are not.
 2. An Australian solicitor has reviewed them.
 3. The iPhone app records age confirmation and acceptance for every way a person can enter, and the in-app text is the same version as the site.
 4. You explicitly approve publication.

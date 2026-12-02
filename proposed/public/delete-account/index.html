@@ -57,7 +57,7 @@
   <li>A copy on another device, until that device signs out and clears local data.</li>
   <li>An invitation record for the email address. Deleting the account does not remove it. Whether that must change is a question for a solicitor.</li>
   <li>Records that remain in Apple Health. This deletion does not change Apple Health.</li>
-  <li>Provider backups. [Insert the Supabase backup retention. It is not recorded, and this draft does not guess a number of days.]</li>
+  <li>Supabase database backups. The operator confirmed daily physical backups kept for seven days, with Point-in-Time Recovery off. A deleted account can remain in a backup until that backup ages out. Storage API objects are not part of those database backups. Exercise media loaded from Cloudflare is a separate store, and this draft does not state how long Cloudflare keeps it.</li>
 </ul>
 <p>How information is handled is described in the <a href="/privacy">Privacy Policy</a>.</p>
 
