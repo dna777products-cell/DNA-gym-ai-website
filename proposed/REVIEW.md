@@ -24,7 +24,8 @@ Read from the operator, including the Supabase dashboard. These are now in the p
 - The operator is Daniel Barnes, an Australian sole trader, using an existing ABN. The ABN number is not printed. No registered business name or street address was supplied.
 - The Apple Developer account that signs the iPhone app is Daniel Barnes (Individual).
 - Supabase is on the Pro plan. The primary database is in Sydney, Australia, region `ap-southeast-2`. The app uses https://auth.dnagymai.com.
-- Scheduled physical database backups run daily and are kept for seven days. Point-in-Time Recovery is off. Storage API objects are not in those database backups. The app code does not call the Supabase Storage API. Exercise media is loaded from Cloudflare R2.
+- Scheduled physical database backups run daily and are kept for seven days. Point-in-Time Recovery is off. Storage API objects are not in those database backups. The app code does not call the Supabase Storage API.
+- Exercise media is in R2 bucket `dna-gym-ai-exercise-media`, location Oceania (OC). The public development URL is enabled. Completed animation files have no automatic expiry. Oceania is not a finding about the website’s processing country.
 - A Sydney database does not mean Cloudflare, Resend, Apple, Google, or Supabase’s other processors handle the information in Australia. Those countries are still unread.
 - The exercise animations are licensed from DevWorx Consulting LLC under the ExerciseDB End User License Agreement, version 2026.2, effective 13 August 2026. The licence is perpetual, non-exclusive, non-transferable, and non-sublicensable. The PDF is not in this repository. The app-repository audit is `docs/legal/EXERCISEDB_LICENCE_AUDIT.md`. The original GIFs are on a public R2 host. That host was not changed.
 - The remaining original artwork was created during development. The approved black DNA GYM AI wordmark is unchanged.
@@ -103,7 +104,7 @@ This note is not a solicitor’s opinion and it does not say the app is complian
 - Whether the Health Records and Information Privacy Act 2002 (NSW) applies.
 - Whether body measurements, heart rate, workout history, calorie estimates, the optional profile date of birth, sex, and goal weight are sensitive information, and whether the prepared consent is enough.
 - The countries where Supabase’s subprocessors, Cloudflare, Resend, Apple and Google process this product’s information. Do not treat `ap-southeast-2` as the answer for those companies.
-- Cloudflare’s retention for the website and for the R2 exercise media.
+- The website’s Cloudflare processing country. R2 completed animation files have no automatic expiry. The website’s retention is still unread.
 - Sections 5–19 of the located ExerciseDB EULA. The document is located. Its numbered sections are not in the repository, so they are not marked compliant.
 - Whether anyone other than the operator has a claim in the artwork created during development. The operator confirmed he created that remaining artwork. This draft does not record a written assignment.
 - A Therapeutic Goods Administration view of the general-fitness wording.
