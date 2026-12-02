@@ -104,7 +104,7 @@ There is no written breach procedure in the product repository. The proposed pro
 
 ## Exercise images and other people’s content
 
-The operator purchased the exercise animations and holds the original licence documents on his own computer. The licence wording has not yet been checked against what the app ships, so this draft does not quote the licence or say what it permits. The operator has confirmed that the remaining original artwork was created during development. This draft does not name a registered copyright or a written assignment. Montserrat is the bundled font. The rest-timer sounds in the current app are original generated tones. The approved black DNA GYM AI wordmark is unchanged. A solicitor, with the animation licence papers, still needs to confirm what can ship in the Australian app.
+The operator has located the ExerciseDB End User License Agreement from DevWorx Consulting LLC, version 2026.2, effective 13 August 2026. It is perpetual, non-exclusive, non-transferable, and non-sublicensable. He says it permits a commercial fitness application to display the animations and to generate workouts and exercise recommendations, subject to the agreement’s restrictions. This draft does not quote the agreement, and it does not say the app already meets every restriction. A separate audit found the original animation files on a public media host. That finding is not fixed in this draft. The operator has confirmed that the remaining original artwork was created during development. This draft does not name a registered copyright or a written assignment. Montserrat is the bundled font. The rest-timer sounds in the current app are original generated tones. The approved black DNA GYM AI wordmark is unchanged.
 
 ## Contact
 
@@ -152,7 +152,7 @@ The operator does not exclude liability for death or personal injury caused by n
 
 ## Your training records
 
-Workouts and measurements you enter stay on your account so the app can show them to you. Exercise names, instructions and demonstration media are part of the product catalogue. The operator purchased the exercise animations and holds the licence papers. The wording of that licence still has to be checked before this draft can say what it allows. The remaining original artwork was created during development.
+Workouts and measurements you enter stay on your account so the app can show them to you. Exercise names, instructions and demonstration media are part of the product catalogue. The operator has located an ExerciseDB licence from DevWorx Consulting LLC, version 2026.2, effective 13 August 2026. This draft does not quote it and does not say every restriction is already met. The remaining original artwork was created during development.
 
 ## Availability and ending access
 

@@ -26,7 +26,7 @@ Read from the operator, including the Supabase dashboard. These are now in the p
 - Supabase is on the Pro plan. The primary database is in Sydney, Australia, region `ap-southeast-2`. The app uses https://auth.dnagymai.com.
 - Scheduled physical database backups run daily and are kept for seven days. Point-in-Time Recovery is off. Storage API objects are not in those database backups. The app code does not call the Supabase Storage API. Exercise media is loaded from Cloudflare R2.
 - A Sydney database does not mean Cloudflare, Resend, Apple, Google, or Supabase’s other processors handle the information in Australia. Those countries are still unread.
-- The exercise animations were purchased. The licence papers are on the operator’s computer. The wording has not been checked against the app.
+- The exercise animations are licensed from DevWorx Consulting LLC under the ExerciseDB End User License Agreement, version 2026.2, effective 13 August 2026. The licence is perpetual, non-exclusive, non-transferable, and non-sublicensable. The PDF is not in this repository. The app-repository audit is `docs/legal/EXERCISEDB_LICENCE_AUDIT.md`. The original GIFs are on a public R2 host. That host was not changed.
 - The remaining original artwork was created during development. The approved black DNA GYM AI wordmark is unchanged.
 
 ## Facts still taken from the repositories
@@ -92,7 +92,7 @@ This note is not a solicitor’s opinion and it does not say the app is complian
 - Decide whether an invitation email is deleted or anonymised when the account is deleted. Deletion currently leaves it.
 - Read the seven-day backup limit as an operational fact: a restore cannot recover a change older than the retained backups, and Point-in-Time Recovery is off.
 - Ask the solicitor whether the ABN must be printed, and whether any registered business name or address must be printed. Do not invent them.
-- Have the animation licence wording read against the files in the app before submission.
+- Compare sections 5–19 of ExerciseDB EULA 2026.2 with the public R2 host before submission. The audit did not have those sections. Do not leave the original GIFs on an address anyone can request by id.
 - Consider insurance and a short written breach note. None is recorded. This review does not say either is legally required.
 
 ## Outstanding verification
@@ -104,7 +104,7 @@ This note is not a solicitor’s opinion and it does not say the app is complian
 - Whether body measurements, heart rate, workout history, calorie estimates, the optional profile date of birth, sex, and goal weight are sensitive information, and whether the prepared consent is enough.
 - The countries where Supabase’s subprocessors, Cloudflare, Resend, Apple and Google process this product’s information. Do not treat `ap-southeast-2` as the answer for those companies.
 - Cloudflare’s retention for the website and for the R2 exercise media.
-- The exercise-animation licence wording, checked against the papers on the operator’s computer.
+- Sections 5–19 of the located ExerciseDB EULA. The document is located. Its numbered sections are not in the repository, so they are not marked compliant.
 - Whether anyone other than the operator has a claim in the artwork created during development. The operator confirmed he created that remaining artwork. This draft does not record a written assignment.
 - A Therapeutic Goods Administration view of the general-fitness wording.
 - Which Australian Consumer Law sentences a solicitor will keep.
@@ -124,7 +124,7 @@ This note is not a solicitor’s opinion and it does not say the app is complian
 - Can complimentary access be revoked while workouts remain, without misleading the person under the Australian Consumer Law?
 - Which liability sentences survive the Australian Consumer Law?
 - Does the general-fitness wording need a Therapeutic Goods Administration review?
-- Does the purchased animation licence cover an Australian App Store app?
+- Does ExerciseDB EULA 2026.2 allow the original GIFs to remain on a public R2 address, and what notice must the exercise screen show?
 - What breach procedure, if any, is required? No insurance is recorded.
 
 ## What was not done
