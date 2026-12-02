@@ -26,14 +26,15 @@ Read from the operator, including the Supabase dashboard. These are now in the p
 - Supabase is on the Pro plan. The primary database is in Sydney, Australia, region `ap-southeast-2`. The app uses https://auth.dnagymai.com.
 - Scheduled physical database backups run daily and are kept for seven days. Point-in-Time Recovery is off. Storage API objects are not in those database backups. The app code does not call the Supabase Storage API.
 - Exercise media is in R2 bucket `dna-gym-ai-exercise-media`, location Oceania (OC). The public development URL is enabled. Completed animation files have no automatic expiry. Oceania is not a finding about the website’s processing country.
-- A Sydney database does not mean Cloudflare, Resend, Apple, Google, or Supabase’s other processors handle the information in Australia. Those countries are still unread.
+- Invitation email uses Resend. The legal provider is Plus Five Five, Inc. The verified domain is dnagymai.com. The sending region is Tokyo, Japan (`ap-northeast-1`). The agreement was updated on 31 December 2025 and signed by Resend on 14 January 2026. Its primary processing location is the United States. The subprocessor list updated on 5 November 2026 identifies 22 providers as USA. That is not a finding that each of them receives this product’s customer data. Exhibit A says sensitive-data processing is not applicable. A new account’s email still contains a temporary password. Routine email retention while the account stays open was not confirmed. Email tracking is not configured. TLS is opportunistic. The free plan is 3,000 emails a month and 100 a day. The dashboard’s SOC 2 Type II and annual penetration-testing reports are Resend’s, not a certification of this product.
+- A Sydney database does not mean Cloudflare, Apple, Google, or Supabase’s other processors handle the information in Australia. Those countries are still unread. Resend’s United States location does not answer them.
 - The exercise animations are licensed from DevWorx Consulting LLC under the ExerciseDB End User License Agreement, version 2026.2, effective 13 August 2026. The licence is perpetual, non-exclusive, non-transferable, and non-sublicensable. The PDF is not in this repository. The app-repository audit is `docs/legal/EXERCISEDB_LICENCE_AUDIT.md`. The original GIFs are on a public R2 host. That host was not changed.
 - The remaining original artwork was created during development. The approved black DNA GYM AI wordmark is unchanged.
 
 ## Facts still taken from the repositories
 
 - Support address support@dnagymai.com. Invitation mail is sent from noreply@dnagymai.com.
-- Passwords are handled by Supabase Auth. A temporary invitation password is emailed and is not stored in the app database.
+- Passwords are handled by Supabase Auth. A new account’s invitation email, sent through Resend, includes a temporary password. The password is not stored in the app database. The recommended change, not yet made, is a single-use set-password link so Resend does not receive the password.
 - Programs labelled AI are assembled on the phone. The app dependencies do not include an external AI service.
 - Apple Health is read-only and optional. Android Health Connect is not part of this iPhone release.
 - Account deletion removes the Auth user and cascaded account rows. An invitation row for the email address is not removed. Apple Health records on the phone are not removed.
@@ -103,7 +104,7 @@ This note is not a solicitor’s opinion and it does not say the app is complian
 - Whether the Privacy Act 1988 applies, including the small-business provisions or a health-service characterisation.
 - Whether the Health Records and Information Privacy Act 2002 (NSW) applies.
 - Whether body measurements, heart rate, workout history, calorie estimates, the optional profile date of birth, sex, and goal weight are sensitive information, and whether the prepared consent is enough.
-- The countries where Supabase’s subprocessors, Cloudflare, Resend, Apple and Google process this product’s information. Do not treat `ap-southeast-2` as the answer for those companies.
+- Whether Australian Privacy Principle 8 is met for the Resend disclosure, and which of the 22 listed USA providers actually receive this product’s mail. The countries where Supabase’s subprocessors, Cloudflare, Apple and Google process this product’s information. Do not treat `ap-southeast-2` or `ap-northeast-1` as the answer for those companies.
 - The website’s Cloudflare processing country. R2 completed animation files have no automatic expiry. The website’s retention is still unread.
 - Sections 5–19 of the located ExerciseDB EULA. The document is located. Its numbered sections are not in the repository, so they are not marked compliant.
 - Whether anyone other than the operator has a claim in the artwork created during development. The operator confirmed he created that remaining artwork. This draft does not record a written assignment.
@@ -120,7 +121,7 @@ This note is not a solicitor’s opinion and it does not say the app is complian
 - Does the NSW Health Records and Information Privacy Act 2002 apply?
 - Is the prepared health-consent record sufficient for the information the app stores?
 - Is goal weight health information if it stays available without that consent?
-- Which countries must be named for Supabase, Cloudflare, Resend, Apple and Google, given the database itself is in Sydney?
+- Does Australian Privacy Principle 8 apply to the Resend invitation mail, and is the signed agreement a reasonable step? Which countries must still be named for Supabase, Cloudflare, Apple and Google?
 - Do seven-day database backups, with Point-in-Time Recovery off, meet the retention duty once a person deletes the account?
 - Can complimentary access be revoked while workouts remain, without misleading the person under the Australian Consumer Law?
 - Which liability sentences survive the Australian Consumer Law?
