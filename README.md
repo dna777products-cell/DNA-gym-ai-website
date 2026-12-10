@@ -6,7 +6,7 @@ This is a separate project from the DNA Gym AI mobile app. Do not copy these fil
 
 ## Architecture
 
-Static HTML and one CSS file. There is no JavaScript, no framework, no build step, no analytics, no cookies banner and no support form.
+Static HTML and one CSS file. Two small scripts run only on the download page and the password continuation page. There is no framework, no build step, no analytics, no cookies banner and no support form.
 
 Clean URLs are directories inside `public/`:
 
@@ -17,6 +17,8 @@ Clean URLs are directories inside `public/`:
 | `/terms` | `public/terms/index.html` |
 | `/health-disclaimer` | `public/health-disclaimer/index.html` |
 | `/support` | `public/support/index.html` |
+| `/download` | `public/download/index.html` |
+| `/open` | `public/open/index.html` |
 
 Cloudflare Pages serves `privacy/index.html` for `/privacy` and `/privacy/`. No `.html` suffix is required. This README stays outside `public/`, so it is not part of the deployed site.
 
@@ -32,7 +34,7 @@ Open the local address the server prints. That address is only for preview.
 
 ## Cloudflare Pages
 
-Do not change DNS from this repository. Connect the site in the Cloudflare dashboard when you are ready.
+This repository has no GitHub Actions workflow and no Wrangler file. Cloudflare Pages serves the `public` directory. DNS is not changed from this repository.
 
 - Framework preset: None
 - Build command: leave empty
@@ -40,15 +42,22 @@ Do not change DNS from this repository. Connect the site in the Cloudflare dashb
 - Root directory: repository root
 - Environment variables: none
 
-After the first Pages deploy, add the custom domain `dnagymai.com` in the Pages project. The domain is already on Cloudflare.
+The custom domain `dnagymai.com` is already on the live site. When the Pages project is connected to this GitHub repository, merging to `main` publishes that site. A pull request branch does not replace it. Do not merge until that publish is intended.
 
 Production canonical URL: `https://dnagymai.com`
 
-## Store buttons later
+## Download page
 
-The app does not have final Apple App Store or Google Play URLs. The homepage shows “App store availability coming soon.” and does not link to a store.
+`https://dnagymai.com/download` is the permanent install page. Invitation emails, text messages and the app link here.
 
-When real URLs exist, add them inside `#store-downloads` in `public/index.html`, using the `store-link` class already in `public/css/styles.css`. Remove the coming-soon line at that time. Do not add a link until the URL is the live store listing.
+Store buttons stay off until `public/download/stores.json` contains the live listing URLs:
+
+- `appleAppStoreUrl` must be an `https://apps.apple.com/...` address
+- `googlePlayUrl` must be an `https://play.google.com/store/apps/...` address
+
+Leave a value as an empty string to keep the beta instructions for that store. Do not put a TestFlight link or any other address that is not the public listing. Saving this file and deploying the website updates the buttons. The mobile app does not need a new build for that change.
+
+`/open` is the phone continuation page for a one-time password link. On a computer it explains what to do and does not request the link.
 
 ## Legal sources
 
