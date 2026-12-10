@@ -37,13 +37,14 @@
         <p class="meta">DNA Gym AI</p>
         <h1>Continue on your phone</h1>
       </div>
-      <div class="notice" id="continue-desktop">
-        <p>You are on a computer. Install DNA Gym AI from the <a href="https://dnagymai.com/download">download page</a>, then open the invitation email on your iPhone or Android.</p>
-        <p>This page has not used your one-time password link. It stays available until you continue on the phone where the app is installed.</p>
-      </div>
-      <div class="notice" id="continue-phone" hidden>
-        <p>DNA Gym AI needs to be installed on this phone before you create your password. If it is not installed yet, use the <a href="https://dnagymai.com/download">download page</a> first.</p>
+      <div class="notice" id="continue-phone">
+        <p>Install DNA Gym AI from the <a href="https://dnagymai.com/download">download page</a> if it is not on this phone yet.</p>
+        <p>Tap Continue in the app. The one-time link is not used until you tap the button.</p>
         <p><button type="button" id="continue-button" class="store-link">Continue in the app</button></p>
+      </div>
+      <div class="notice" id="continue-desktop" hidden>
+        <p>This looks like a computer. Install DNA Gym AI from the <a href="https://dnagymai.com/download">download page</a>, then open the invitation email on your iPhone or Android.</p>
+        <p>If you are already on your phone, tap Continue in the app above. That tap is the only step that uses the one-time link.</p>
       </div>
       <div class="notice" id="continue-invalid" hidden>
         <p>This page does not have a usable password link. Install the app from the <a href="https://dnagymai.com/download">download page</a>, then open the invitation email on your iPhone or Android.</p>
@@ -69,6 +70,9 @@
       <p class="copy">© 2026 DNA Gym AI</p>
     </div>
   </footer>
-  <script type="module" src="/open/continue.js"></script>
+  <noscript>
+    <p class="notice">JavaScript is off, so this page has not used the one-time link. Turn JavaScript on, or open the invitation email in Safari or Chrome and tap Continue in the app.</p>
+  </noscript>
+  <script src="/open/continue.js"></script>
 </body>
 </html>

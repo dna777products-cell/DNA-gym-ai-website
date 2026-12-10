@@ -2,10 +2,15 @@
 const VERIFY_HOSTS = new Set(['auth.dnagymai.com', 'gdvxkctbcsuvbmzuzbsx.supabase.co']);
 const APP_REDIRECT = 'dnagymai://auth/callback';
 
+/**
+ * Used only to choose the on-screen note.
+ * A phone whose browser hides its device name can still tap Continue.
+ */
 export function isHandheldDevice(input) {
   const ua = (input && input.userAgent) || '';
-  if (/Android|iPhone|iPod|iPad/i.test(ua)) return true;
-  return (input && input.maxTouchPoints ? input.maxTouchPoints : 0) > 1 && /Macintosh/i.test(ua);
+  if (/Android|iPhone|iPod|iPad|Mobile|GSA|CriOS|FxiOS|EdgiOS/i.test(ua)) return true;
+  const points = input && input.maxTouchPoints ? input.maxTouchPoints : 0;
+  return points > 1 && /Macintosh|Mac OS X/i.test(ua);
 }
 
 /**
@@ -29,10 +34,4 @@ export function continueTarget(raw) {
   if (token.length < 16) return null;
   if (url.searchParams.has('password') || url.searchParams.has('temporary_password')) return null;
   return url.toString();
-}
-
-/** A computer never receives the verify address. The one-time link stays unused. */
-export function openOnHandheld(handheld, target) {
-  if (!handheld || !target) return null;
-  return target;
 }
