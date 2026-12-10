@@ -57,7 +57,7 @@ Store buttons stay off until `public/download/stores.json` contains the live lis
 
 Leave a value as an empty string to keep the beta instructions for that store. Do not put a TestFlight link or any other address that is not the public listing. Saving this file and deploying the website updates the buttons. The mobile app does not need a new build for that change.
 
-`/open` is the phone continuation page for a one-time password link. On a computer it explains what to do and does not request the link.
+`/open` is the continuation page for a one-time password link. Continue in the app is on the page for every browser. A computer also sees a short note. The one-time link is requested only after that button is tapped. The site sends one Content Security Policy, and that policy allows the page's own script. A second policy on the same page blocks the script.
 
 ## Legal sources
 
